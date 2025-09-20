@@ -1,0 +1,49 @@
+{
+  "name": "@yojimboshi/p2p-auto-trader",
+  "version": "1.0.0",
+  "description": "Professional automated P2P cryptocurrency trading system with intelligent price competition algorithms for Remitano exchange",
+  "main": "src/index.js",
+  "keywords": [
+    "cryptocurrency",
+    "trading",
+    "p2p",
+    "automation",
+    "remitano",
+    "price-competition",
+    "algorithmic-trading",
+    "bitcoin",
+    "ethereum",
+    "usdt"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "usdt": "node src/usdt.js",
+    "stay-active": "node src/stayActive.js"
+  },
+  "dependencies": {
+    "any-observable": "^0.3.0",
+    "axios": "^0.18.0",
+    "axios-adapter-hmac": "^0.1.1",
+    "chalk": "^2.4.2",
+    "cli-table3": "^0.6.5",
+    "dotenv": "^16.4.5",
+    "inquirer": "^6.2.2",
+    "listr": "^0.14.3",
+    "puppeteer": "^23.5.3",
+    "qs": "^6.7.0"
+  },
+  "author": "Yojimboshi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yojimboshi/p2p-auto-trader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yojimboshi/p2p-auto-trader/issues"
+  },
+  "homepage": "https://github.com/yojimboshi/p2p-auto-trader#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
